@@ -12,6 +12,15 @@ interface Project {
 
 export const getProjects = (t: Translator): Project[] => [
   {
+    title: 'Rafio',
+    description:
+      t("Vue 3 ve ASP.NET Core ile geliştirilen kişisel ürün ve stok yönetimi uygulaması. Kullanıcıya özel envanter, stok ve değer özetleri, arama, filtreleme ve CSV dışa aktarma özellikleri sunar."),
+    technologies: ['Vue 3', 'TypeScript', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'SQL Server'],
+    link: 'https://github.com/someoxygen/Rafio',
+    demoLink: 'https://rafio.mustafaycl37.workers.dev',
+    category: 'Full-Stack'
+  },
+  {
     title: 'Rota',
     description:
       t("Vue 3 ve ASP.NET Core ile geliştirilen görev yönetimi uygulaması. Kullanıcılar hesap oluşturabilir, giriş yapabilir ve görevleri tek bir ekran üzerinden yönetebilir."),
