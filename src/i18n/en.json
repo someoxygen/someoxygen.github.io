@@ -121,5 +121,6 @@
   "Sistem ve Ağ Uzmanlığı Eğitimi": "System and Network Specialist Training",
   "C# ile Nesne Yönelimli Programlama": "Object-Oriented Programming with C#",
   "HTML & CSS3 ile Duyarlı Web Geliştirme": "Responsive Web Development with HTML & CSS3",
-  "Bootstrap CSS Çerçevesi": "Bootstrap CSS Framework"
+  "Bootstrap CSS Çerçevesi": "Bootstrap CSS Framework",
+  "Vue 3 ve ASP.NET Core ile geliştirilen kişisel ürün ve stok yönetimi uygulaması. Kullanıcıya özel envanter, stok ve değer özetleri, arama, filtreleme ve CSV dışa aktarma özellikleri sunar.": "A personal product and inventory management application built with Vue 3 and ASP.NET Core. Features private inventories, stock and value summaries, search, filtering, and CSV export."
 }
