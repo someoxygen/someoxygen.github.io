@@ -12,6 +12,15 @@ interface Project {
 
 export const getProjects = (t: Translator): Project[] => [
   {
+    title: 'QueryMind',
+    description:
+      t("Soruları SQL'e dönüştüren yapay zekâ destekli veri analizi platformu. Türkçe veya İngilizce sorulan soru için PostgreSQL sorgusu önerir; kullanıcı sorguyu inceleyip çalıştırır, sonuçları rapor ve panolara dönüştürür. Salt okunur sorgu yürütme, onaylı veri değişikliği ve MCP sunucusu içerir."),
+    technologies: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'pgvector', 'Gemini', 'MCP', 'Docker'],
+    link: 'https://github.com/someoxygen/QueryMind',
+    demoLink: 'https://querymind-clx.pages.dev',
+    category: 'Full-Stack'
+  },
+  {
     title: 'Rafio',
     description:
       t("Vue 3 ve ASP.NET Core ile geliştirilen kişisel ürün ve stok yönetimi uygulaması. Kullanıcıya özel envanter, stok ve değer özetleri, arama, filtreleme ve CSV dışa aktarma özellikleri sunar."),
